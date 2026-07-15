@@ -77,6 +77,14 @@ The solution is built **without deep learning or GPU**, making it lightweight an
 
 ## 6. Installation
 ```bash
-pip install opencv-contrib-python
-pip install numpy imutils scikit-image
-pip install pytesseract
+pip install opencv-contrib-python.
+pip install numpy imutils scikit-image.
+pip install pytesseract.
+
+## 👩‍🎓 Author
+
+**Sumaira Safeer**  
+Computer Engineer 
+COMSATS University Islamabad, Attock Campus  
+[LinkedIn](https://www.linkedin.com/in/sumaira-safeer-948804418/)
+
